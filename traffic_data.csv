@@ -1,0 +1,31 @@
+Vehicle Type,Number Plate,State,District,Violation,Challan Amount
+Bus,TS-43-OE-7452,Telangana,Hyderabad,Signal Jump,1000
+Car,TS-71-YC-5276,Karnataka,Mysore,No Seatbelt,1000
+Bus,TS-13-CA-2686,Telangana,Hyderabad,Overspeeding,2000
+Truck,TS-18-FD-1596,Telangana,Hyderabad,Overspeeding,2000
+Bus,TS-58-OD-2232,Karnataka,Mysore,Overspeeding,2000
+Car,TS-85-QK-2629,Telangana,Hyderabad,No Seatbelt,1000
+Car,TS-85-ZD-5472,Andhra Pradesh,Guntur,No Seatbelt,1000
+Bike,TS-73-TR-6338,Karnataka,Bangalore,Overspeeding,2000
+Truck,TS-17-LE-3106,Karnataka,Bangalore,No Seatbelt,1000
+Auto,TS-85-RK-4746,Andhra Pradesh,Guntur,No Helmet,500
+Bus,TS-33-JC-9805,Andhra Pradesh,Vijayawada,No Seatbelt,1000
+Bike,TS-54-SV-9173,Telangana,Warangal,No Seatbelt,1000
+Truck,TS-95-NW-6053,Andhra Pradesh,Guntur,No Helmet,500
+Auto,TS-62-SF-3936,Karnataka,Mysore,Overspeeding,2000
+Car,TS-16-DO-8276,Karnataka,Bangalore,Overspeeding,2000
+Bike,TS-22-JW-8389,Telangana,Warangal,Signal Jump,1000
+Truck,TS-97-LZ-7416,Karnataka,Mysore,Signal Jump,1000
+Car,TS-83-BC-2604,Telangana,Hyderabad,Overspeeding,2000
+Auto,TS-78-JN-9788,Andhra Pradesh,Vijayawada,Signal Jump,1000
+Truck,TS-71-LD-2741,Karnataka,Bangalore,No Seatbelt,1000
+Car,TS-65-AC-7763,Telangana,Warangal,Signal Jump,1000
+Bus,TS-87-LG-7819,Karnataka,Bangalore,No Seatbelt,1000
+Car,TS-38-AJ-7060,Karnataka,Bangalore,Signal Jump,1000
+Bus,TS-44-HS-9961,Telangana,Warangal,No Seatbelt,1000
+Car,TS-13-MZ-7786,Karnataka,Mysore,No Seatbelt,1000
+Truck,TS-90-WK-5125,Andhra Pradesh,Guntur,Signal Jump,1000
+Truck,TS-79-BZ-2144,Telangana,Hyderabad,Overspeeding,2000
+Truck,TS-50-BR-7931,Andhra Pradesh,Vijayawada,No Helmet,500
+Bike,TS-91-HR-3143,Karnataka,Mysore,No Helmet,500
+Auto,TS-12-EA-8589,Karnataka,Bangalore,No Seatbelt,1000

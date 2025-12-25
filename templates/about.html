@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About The System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <h1>About the Project</h1>
+</header>
+<nav>
+    <a href="/">Home</a>
+    <a href="{{ url_for('dashboard')}}">Dashboard</a>
+    <a href="{{ url_for('about') }}">About</a>
+</nav>
+
+<div class="tech-icons">
+    <img src="{{ url_for('static', filename='python.png') }}" alt="Python">
+    <img src="{{ url_for('static', filename='flask.png') }}" alt="Flask">
+    <img src="{{ url_for('static', filename='opencv.png') }}" alt="OpenCV">
+</div>
+
+<main style="max-width: 900px; margin: 40px auto; background: white; padding: 30px; border-radius: 10px; text-align: left;">
+    <h2>How It Works</h2>
+    <p>This system utilizes a layered approach to traffic management:</p>
+    
+    <ol>
+        <li><strong>Perception Layer:</strong> High-definition cameras capture live feeds. OpenCV and YOLOv8 models perform object detection to categorize vehicles.</li>
+        <li><strong>Decision Layer:</strong> A Python-based logic engine calculates the weighted density. For example, a Bus is weighted higher than a Bike because it carries more people.</li>
+        <li><strong>Execution Layer:</strong> The Flask server sends updated signal timings to the traffic light controllers (simulated here) and the web dashboard.</li>
+    </ol>
+
+    <hr>
+
+    <h3>The Tech Stack</h3>
+    <ul>
+        <li><strong>Backend:</strong> Python / Flask</li>
+        <li><strong>Frontend:</strong> HTML5 / CSS3 (Responsive Design)</li>
+        <li><strong>AI/ML:</strong> OpenCV (Computer Vision), YOLOv8</li>
+        <li><strong>Logic:</strong> Dynamic Time Allocation Algorithm</li>
+    </ul>
+</main>
+
+<footer>
+    <p>© 2025 Smart Traffic Management Project</p>
+</footer>
+
+</body>
+</html>

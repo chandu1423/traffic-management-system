@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Traffic Management</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <h1>🚦 Smart Traffic Management System</h1>
+    <p>AI-Powered Congestion Control & Automated Enforcement</p>
+</header>
+
+<nav>
+    <a href="{{ url_for('home') }}">Home</a>
+    <a href="{{ url_for('dashboard') }}">Dashboard</a>
+    <a href="{{ url_for('about') }}">About</a>
+</nav>
+
+<main>
+    <section style="text-align: center; padding: 40px;">
+        <img src="{{ url_for('static', filename='smart_city.png') }}" alt="Smart City" style="width: 60%; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.2);">
+        <h2 style="margin-top: 20px;">Automating Urban Mobility</h2>
+        <p style="max-width: 700px; margin: 0 auto;">Our system uses real-time data analysis to reduce traffic wait times and ensure road safety through automated monitoring.</p>
+    </section>
+
+    <section style="background: white; padding: 40px 20px; display: flex; justify-content: space-around; flex-wrap: wrap; gap: 20px;">
+        <div style="flex: 1; min-width: 300px; padding: 20px; border-left: 5px solid #2c3e50;">
+            <h3>🔍 How It Works</h3>
+            <p>The system reads data from a <strong>traffic dataset</strong> (simulating real-time cameras). It calculates a "Traffic Score" based on vehicle weight: 
+                <ul>
+                    <li>Bikes = 1pt, Cars = 2pts, Buses/Trucks = 4pts</li>
+                </ul>
+            </p>
+        </div>
+        <div style="flex: 1; min-width: 300px; padding: 20px; border-left: 5px solid #e74c3c;">
+            <h3>📝 E-Challan System</h3>
+            <p>Violations are detected automatically based on vehicle density and time slots. The system logs:
+                <ul>
+                    <li><strong>Over-speeding:</strong> Detected during peak hours.</li>
+                    <li><strong>Lane Misuse:</strong> For heavy vehicles like Buses/Trucks.</li>
+                    <li><strong>Helmet Violations:</strong> Randomly sampled for high-risk zones.</li>
+                </ul>
+            </p>
+        </div>
+    </section>
+
+    <div style="text-align: center; padding: 40px;">
+        <a href="{{ url_for('dashboard') }}" class="btn">Launch Live Dashboard</a>
+    </div>
+</main>
+
+<footer>
+    <p>© 2025 India Traffic Analytics | Data Generated for {{ traffic_data|length if traffic_data else "Multiple" }} Junctions</p>
+</footer>
+
+</body>
+</html>

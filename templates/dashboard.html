@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header><h1>📊 Traffic Analytics Dashboard</h1></header>
+    <nav>
+        <a href="/">Home</a> <a href="/dashboard">Dashboard</a> <a href="/about">About</a>
+    </nav>
+
+    <div class="metrics" style="display:flex; justify-content:space-around; padding:20px;">
+        <div class="card" style="width:45%; height:400px; background:white; padding:20px; border-radius:10px;">
+            <h3>Vehicle Comparison (Bar)</h3>
+            <canvas id="barChart"></canvas>
+        </div>
+        <div class="card" style="width:45%; height:400px; background:white; padding:20px; border-radius:10px;">
+            <h3>Traffic Split (Pie)</h3>
+            <canvas id="pieChart"></canvas>
+        </div>
+    </div>
+
+    <table>
+        <tr><th>Location</th><th>Bikes</th><th>Cars</th><th>Buses</th><th>Trucks</th><th>Density</th><th>Time</th></tr>
+        {% for row in traffic_data %}
+        <tr>
+            <td>{{ row.district }} - {{ row.junction }}</td>
+            <td>{{ row.bikes }}</td><td>{{ row.cars }}</td><td>{{ row.buses }}</td><td>{{ row.trucks }}</td>
+            <td><span class="density-{{ row.density|lower }}">{{ row.density }}</span></td>
+            <td>{{ row.green_time }}s</td>
+        </tr>
+        {% endfor %}
+    </table>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            let b = 0, c = 0, bu = 0, t = 0;
+            {% for row in traffic_data %}
+                b += {{ row.bikes }}; c += {{ row.cars }}; bu += {{ row.buses }}; t += {{ row.trucks }};
+            {% endfor %}
+
+            const chartData = {
+                labels: ['Bikes', 'Cars', 'Buses', 'Trucks'],
+                datasets: [{
+                    label: 'Total Count',
+                    data: [b, c, bu, t],
+                    backgroundColor: ['#3498db', '#2ecc71', '#f1c40f', '#e74c3c']
+                }]
+            };
+
+            new Chart(document.getElementById('barChart'), { type: 'bar', data: chartData, options: { maintainAspectRatio: false } });
+            new Chart(document.getElementById('pieChart'), { type: 'pie', data: chartData, options: { maintainAspectRatio: false } });
+        });
+    </script>
+</body>
+</html>
